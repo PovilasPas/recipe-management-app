@@ -1,0 +1,30 @@
+package com.povilaspas.recipemanagementapp.navigation.registrations.ingredients
+
+import androidx.lifecycle.viewmodel.compose.viewModel
+import androidx.navigation.compose.composable
+import com.povilaspas.recipemanagementapp.navigation.Route
+import com.povilaspas.recipemanagementapp.navigation.registrations.NavigationContext
+import com.povilaspas.recipemanagementapp.navigation.registrations.NavigationRegistration
+import com.povilaspas.recipemanagementapp.ui.screens.IngredientActionScreen
+import com.povilaspas.recipemanagementapp.viewmodels.IngredientGraphViewModel
+import com.povilaspas.recipemanagementapp.viewmodels.IngredientViewModel
+
+object IngredientAddRegistration : NavigationRegistration {
+    override fun register(context: NavigationContext) {
+        context.graph.composable<Route.IngredientAdd> { backStackEntry ->
+            val graphViewModel: IngredientGraphViewModel = viewModel(
+                viewModelStoreOwner = backStackEntry,
+                factory = IngredientGraphViewModel.factory
+            )
+
+            val viewModel: IngredientViewModel = viewModel(
+                factory = IngredientViewModel.factory(
+                    barcodeChannel = graphViewModel.barcodeChannel,
+                    photoChannel = graphViewModel.photoChannel
+                )
+            )
+
+            IngredientActionScreen(viewModel = viewModel)
+        }
+    }
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254" role="img" aria-labelledby="title description">
+  <title id="title">Green bowl</title>
+  <desc id="description">A cream bowl with two leaf-shaped wisps of green steam.</desc>
+  <rect width="1254" height="1254" fill="#063A2C"/>
+  <g id="steam" fill="#95DC38">
+    <path d="M670 149C855 254 771 407 628 523C547 588 526 642 578 723C406 581 386 480 530 397C635 337 731 282 670 149Z"/>
+    <path d="M825 429C908 595 757 597 688 636C651 657 631 682 626 717C604 576 669 567 752 534C795 517 825 485 825 429Z"/>
+  </g>
+  <path id="bowl" fill="#FBE6C4" d="M467 661C354 669 274 687 274 710C274 857 366 971 494 1014C477 1039 490 1070 523 1070H729C762 1070 775 1039 758 1014C886 971 978 857 978 710C978 687 898 669 785 661C864 670 917 684 917 701C917 727 787 748 626 748S335 727 335 701C335 684 388 670 467 661Z"/>
+</svg>

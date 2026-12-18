@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Center design/launcher-icons/leaf-bowl.svg inside the adaptive icon mask. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1800"
+    android:viewportHeight="1800">
+    <group android:translateX="273" android:translateY="273">
+        <path
+            android:fillColor="#95DC38"
+            android:pathData="M670 149C855 254 771 407 628 523C547 588 526 642 578 723C406 581 386 480 530 397C635 337 731 282 670 149Z" />
+        <path
+            android:fillColor="#95DC38"
+            android:pathData="M825 429C908 595 757 597 688 636C651 657 631 682 626 717C604 576 669 567 752 534C795 517 825 485 825 429Z" />
+        <path
+            android:fillColor="#FBE6C4"
+            android:pathData="M467 661C354 669 274 687 274 710C274 857 366 971 494 1014C477 1039 490 1070 523 1070H729C762 1070 775 1039 758 1014C886 971 978 857 978 710C978 687 898 669 785 661C864 670 917 684 917 701C917 727 787 748 626 748S335 727 335 701C335 684 388 670 467 661Z" />
+    </group>
+</vector>
